@@ -4,11 +4,15 @@ HTTPS is HTTP carried over an encrypted, authenticated connection, provided by T
 
 ## What is inside
 
-- `01-what-https-and-tls-are.md` what the encryption and authentication give you
-- `02-certificates-and-how-trust-works.md` how a browser decides to trust a server
-- `03-hsts-and-forcing-https.md` making HTTPS the only option
-- `04-mixed-content.md` why one insecure resource undermines a secure page
-- `05-keeping-it-healthy.md` renewal, configuration, and ongoing checks
+- [01-what-https-and-tls-are.md](01-what-https-and-tls-are.md) what the encryption and authentication give you
+- [02-certificates-and-how-trust-works.md](02-certificates-and-how-trust-works.md) how a browser decides to trust a server
+- [03-hsts-and-forcing-https.md](03-hsts-and-forcing-https.md) making HTTPS the only option
+- [04-mixed-content.md](04-mixed-content.md) why one insecure resource undermines a secure page
+- [05-keeping-it-healthy.md](05-keeping-it-healthy.md) renewal, configuration, and ongoing checks
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
